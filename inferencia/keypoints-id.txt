@@ -1,0 +1,16 @@
+0: head
+1: neck
+2: left-shoulder
+3: left-elbow
+4: left-hand
+5: right-shoulder
+6: right-elbow
+7: right-hand
+8: center-torso
+9: base-torso
+10: left-hip
+11: left-knee
+12: left-foot
+13: right-hip
+14: right-knee
+15: right-foot
